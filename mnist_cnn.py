@@ -3,6 +3,11 @@
 # Author: Aqsa Gaad
 # Style: PEP 8
 
+"""
+Handwritten digit classification using a CNN trained on the MNIST dataset.
+Demonstrates data augmentation, batch normalisation, dropout regularisation,
+and evaluation via confusion matrix.
+"""
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
